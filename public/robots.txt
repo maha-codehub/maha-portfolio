@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mahascodehubportfolio.netlify.app/sitemap.xml
+Sitemap: https://mahalakshmis-portfolio.netlify.app/sitemap.xml
