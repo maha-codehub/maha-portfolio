@@ -1,0 +1,58 @@
+/* =========================================
+   LEADERSHIP
+========================================= */
+
+.leadership-card {
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 20px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(17, 42, 67, .86),
+    rgba(10, 28, 48, .92)
+  );
+
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.leadership-symbol {
+  width: 54px;
+  height: 54px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+
+  background: rgba(255, 213, 74, .12);
+  border: 1px solid rgba(255, 213, 74, .2);
+
+  color: #FFD54A;
+  font-size: 27px;
+}
+
+.leadership-card h3 {
+  font: 600 23px var(--heading);
+  margin: 10px 0 15px;
+  color: #FFD54A;
+}
+
+.leadership-card ul {
+  padding-left: 18px;
+  margin-bottom: 0;
+}
+
+.leadership-card li {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #FFFFFF;
+  padding-left: 4px;
+  margin: 5px 0;
+}
+
+.leadership-card li::marker {
+  color: #FFD54A;
+}
+
+

@@ -1,0 +1,421 @@
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+  min-height: 760px;
+  padding: 150px 0 90px;
+  display: flex;
+  align-items: center;
+
+  background:
+    radial-gradient(
+      ellipse at 80% 45%,
+      rgba(13, 148, 136, .16),
+      transparent 42%
+    ),
+    linear-gradient(
+      135deg,
+      #080B0B,
+      #101613 58%,
+      #080B0B
+    );
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 50px;
+  position: relative;
+  z-index: 2;
+}
+
+.availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid rgba(255, 213, 74, .22);
+  background: rgba(255, 213, 74, .06);
+  padding: 8px 12px;
+  border-radius: 30px;
+  color: #FFFFFF;
+  font-size: 12px;
+  margin-bottom: 30px;
+}
+
+.availability span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 12px #4ade80;
+}
+
+.hero-kicker,
+.eyebrow,
+.project-type,
+.card-index {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #FFD54A;
+  font-weight: 700;
+}
+
+.hero h1 {
+  width: 100%;
+  max-width: 100%;
+  font: 700 clamp(38px, 6vw, 76px)/1.12 var(--heading);
+  letter-spacing: -2px;
+  margin: 14px 0 18px;
+  color: #FFFFFF;
+  overflow-wrap: normal;
+  word-break: normal;
+  animation: nameEnter 1s ease-out both;
+}
+
+.hero h1 span {
+  display: inline-block;
+  white-space: nowrap;
+
+  background: linear-gradient(
+    90deg,
+    #FFD54A,
+    #FFFFFF,
+    #FFC107,
+    #FFD54A
+  );
+
+  background-size: 250% auto;
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  animation: nameGradient 5s linear infinite;
+}
+
+.hero h2 {
+  font: 500 clamp(18px, 2.3vw, 24px) var(--heading);
+  color: #FFFFFF;
+  margin: 0 0 20px;
+}
+
+.hero h2 i {
+  font-style: normal;
+  color: #FFD54A;
+}
+
+.hero-description {
+  max-width: 540px;
+  color: #FFFFFF;
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 13px;
+  flex-wrap: wrap;
+  margin: 30px 0;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 19px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.btn-primary {
+  color: #101010;
+  background: linear-gradient(
+    110deg,
+    #FFD54A,
+    #FFC107
+  );
+
+  box-shadow: 0 8px 25px rgba(255, 213, 74, .2);
+}
+
+.btn-outline {
+  border: 1px solid rgba(255, 213, 74, .55);
+  color: #FFFFFF;
+}
+
+.hero-socials {
+  display: flex;
+  gap: 24px;
+}
+
+.hero-socials a {
+  font-size: 12px;
+  color: #E5E7EB;
+}
+
+.hero-socials a:hover {
+  color: #FFD54A;
+}
+
+
+/* =========================================
+   HERO VISUAL
+========================================= */
+
+.hero-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 450px;
+  position: relative;
+}
+
+.hero-profile {
+  width: 310px;
+  height: 310px;
+  padding: 5px;
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #FFD54A,
+    #FFC107,
+    #FFFFFF
+  );
+
+  box-shadow:
+    0 0 35px rgba(255, 213, 74, .25),
+    0 0 80px rgba(255, 193, 7, .12);
+
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-profile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: 50%;
+  border: 4px solid #0A192F;
+  display: block;
+}
+
+.orbit {
+  position: absolute;
+  border: 1px solid rgba(255, 213, 74, .12);
+  border-radius: 50%;
+  transform: rotate(-20deg);
+}
+
+.orbit-a {
+  width: 440px;
+  height: 300px;
+}
+
+.orbit-b {
+  width: 360px;
+  height: 450px;
+  transform: rotate(55deg);
+  border-color: rgba(255, 213, 74, .13);
+}
+
+.floating-tag {
+  position: absolute;
+  z-index: 3;
+  padding: 10px 15px;
+  border-radius: 9px;
+  background: #14251C;
+  border: 1px solid rgba(255, 213, 74, .25);
+  color: #FFFFFF;
+  font-size: 12px;
+  box-shadow: 0 12px 30px #020A14;
+}
+
+.tag-react {
+  top: 48px;
+  right: 8px;
+}
+
+.tag-node {
+  bottom: 52px;
+  left: 5px;
+}
+
+.tag-cloud {
+  bottom: 15px;
+  right: 28px;
+}
+
+
+/* =========================================
+   CODE CARD
+========================================= */
+
+.code-card {
+  width: min(430px, 100%);
+  position: relative;
+  z-index: 2;
+  background: rgba(10, 27, 47, .94);
+  border: 1px solid rgba(118, 177, 210, .24);
+  border-radius: 15px;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, .3);
+  overflow: hidden;
+  transform: rotate(2deg);
+}
+
+.code-top {
+  height: 48px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 17px;
+  color: #E5E7EB;
+  font-size: 11px;
+}
+
+.code-top b {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #FFD54A;
+  margin-right: 5px;
+}
+
+.code-top b:first-child {
+  background: #ff7f78;
+}
+
+.code-top b:nth-child(2) {
+  background: #FFD54A;
+}
+
+.code-top b:nth-child(3) {
+  background: #4ade80;
+}
+
+.code-body {
+  padding: 25px 28px 29px;
+  font: 13px/2.1 ui-monospace, monospace;
+  color: #FFFFFF;
+}
+
+.code-body p {
+  margin: 0;
+}
+
+.indent {
+  padding-left: 22px;
+}
+
+.indent2 {
+  padding-left: 43px;
+}
+
+.code-purple,
+.code-blue,
+.code-green {
+  color: #FFD54A;
+}
+
+.code-comment {
+  color: #A7B0B7;
+  margin-top: 14px !important;
+}
+
+
+/* =========================================
+   GLOW
+========================================= */
+
+.hero-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(2px);
+  pointer-events: none;
+}
+
+.glow-one {
+  width: 340px;
+  height: 340px;
+  background: rgba(255, 213, 74, .08);
+  top: 12%;
+  left: -180px;
+}
+
+.glow-two {
+  width: 400px;
+  height: 400px;
+  background: rgba(13, 148, 136, .08);
+  right: -220px;
+  bottom: -100px;
+}
+
+.scroll-cue {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #E5E7EB;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.scroll-cue span {
+  height: 28px;
+  width: 17px;
+  border: 1px solid #FFD54A;
+  border-radius: 12px;
+  position: relative;
+}
+
+.scroll-cue span:after {
+  content: '';
+  position: absolute;
+  top: 5px;
+  left: 7px;
+  width: 2px;
+  height: 6px;
+  background: #FFD54A;
+  border-radius: 2px;
+}
+
+
+
+/* =========================================
+   NAME ANIMATION
+========================================= */
+
+@keyframes nameEnter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes nameGradient {
+  to {
+    background-position: 250% center;
+  }
+}
+
+

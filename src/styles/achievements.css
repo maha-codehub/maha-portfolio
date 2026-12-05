@@ -1,0 +1,55 @@
+/* =========================================
+   ACHIEVEMENTS
+========================================= */
+
+.achievement-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.achievement-card {
+  padding: 27px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(17, 42, 67, .86),
+    rgba(10, 28, 48, .92)
+  );
+
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.achievement-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 213, 74, .4);
+}
+
+.achievement-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #E5E7EB;
+  font-size: 12px;
+}
+
+.achievement-top b {
+  font-size: 26px;
+  color: #FFD54A;
+}
+
+.achievement-card h3 {
+  font: 600 20px var(--heading);
+  margin: 25px 0 10px;
+  color: #FFD54A;
+}
+
+.achievement-card p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+

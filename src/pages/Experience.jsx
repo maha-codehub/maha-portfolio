@@ -16,7 +16,7 @@ export default function Experience() {
             <div><b>04</b><p>Worked with AWS Lightsail, S3, SES, and CloudFront for hosting, storage, email, and content delivery integrations.</p></div>
             <div><b>05</b><p>Maintained GitHub Actions deployment workflows and used PuTTY and WinSCP for server access and file transfer.</p></div>
           </div>
-          <div className="project-stack"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MySQL</span><span>AWS</span><span>GitHub Actions</span></div>
+        
         </div>
       </article>
     </div>

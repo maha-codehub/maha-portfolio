@@ -1,0 +1,259 @@
+
+/* =========================================
+   ABOUT SECTION - DESKTOP
+========================================= */
+
+#about .about-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 0.85fr;
+  grid-template-areas:
+    "main stats"
+    "note note";
+  gap: 18px;
+  align-items: stretch;
+  width: 100%;
+}
+
+#about .about-main {
+  grid-area: main;
+  min-width: 0;
+  padding: 34px 36px;
+  border-radius: 18px;
+}
+
+#about .about-main h3 {
+  font: 700 clamp(28px, 2.5vw, 36px)/1.35 var(--heading);
+  letter-spacing: -1px;
+  color: #FFD54A;
+  margin: 16px 0;
+}
+
+#about .about-main p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #f0f2f5;
+}
+
+#about .card-index {
+  font-size: 14px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+/* =========================================
+   STATISTICS CARDS - RIGHT SIDE
+========================================= */
+
+#about .about-side {
+  grid-area: stats;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  min-width: 0;
+}
+
+#about .mini-stat {
+  min-width: 0;
+  min-height: 110px;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 16px;
+}
+
+#about .mini-stat strong {
+  display: block;
+  font: 800 38px/1.2 var(--heading);
+  color: #FFD54A;
+  margin-bottom: 8px;
+}
+
+#about .mini-stat p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #FFFFFF;
+}
+
+/* =========================================
+   ABOUT NOTE
+========================================= */
+
+#about .about-note {
+  grid-area: note;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 2px;
+  padding: 0 8px;
+}
+
+#about .about-note p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #FFFFFF;
+}
+
+#about .note-icon {
+  color: #FFD54A;
+}
+
+/* =========================================
+   EDUCATION DETAILS
+========================================= */
+
+#about .about-education {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 213, 74, 0.2);
+}
+
+#about .about-education h4 {
+  color: #FFD54A;
+  font-size: 16px;
+  margin: 0 0 6px;
+}
+
+#about .about-education p {
+  font-size: 14px;
+  margin: 0 0 5px;
+}
+
+#about .about-education span {
+  color: #FFD54A;
+  font-size: 12px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  #about .about-grid {
+    grid-template-columns: 1.3fr 0.9fr;
+    gap: 14px;
+  }
+
+  #about .about-main {
+    padding: 26px 22px;
+  }
+
+  #about .mini-stat {
+    padding: 16px;
+  }
+
+  #about .mini-stat strong {
+    font-size: 32px;
+  }
+
+  #about .mini-stat p {
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+  #about .about-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "main"
+      "stats"
+      "note";
+    gap: 16px;
+  }
+
+  #about .about-main {
+    padding: 25px 22px;
+  }
+
+  #about .about-main h3 {
+    font-size: 27px;
+  }
+
+  #about .about-main p {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  #about .about-side {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 12px;
+  }
+
+  #about .mini-stat {
+    min-height: auto;
+    padding: 20px;
+  }
+
+  #about .mini-stat strong {
+    font-size: 34px;
+  }
+
+  #about .mini-stat p {
+    font-size: 14px;
+  }
+
+  #about .about-education h4 {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 400px) {
+  #about .about-main {
+    padding: 22px 18px;
+  }
+
+  #about .about-main h3 {
+    font-size: 24px;
+  }
+}
+
+/* =========================================
+   ABOUT - SKILLS SECTION SPACING
+   NO DIVIDER LINE
+========================================= */
+
+#about.section-pad {
+  padding-bottom: 25px !important;
+  margin-bottom: 0 !important;
+  min-height: auto;
+  border-bottom: none !important;
+}
+
+#skills.section-pad {
+  padding-top: 35px !important;
+  margin-top: 0 !important;
+  min-height: auto;
+  border-top: none !important;
+}
+
+/* Explicitly remove previous divider styles */
+
+#skills::before {
+  display: none !important;
+  content: none !important;
+}
+
+#skills .container {
+  border-top: none !important;
+  padding-top: 0;
+}
+
+/* =========================================
+   MOBILE SECTION SPACING
+========================================= */
+
+@media (max-width: 768px) {
+  #about.section-pad {
+    padding-bottom: 20px !important;
+  }
+
+  #skills.section-pad {
+    padding-top: 25px !important;
+  }
+}

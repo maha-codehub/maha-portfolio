@@ -1,0 +1,41 @@
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.section-heading {
+  max-width: 650px;
+  margin-bottom: 48px;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 13px;
+}
+
+.section-heading h2 {
+  font: 700 clamp(32px, 4.5vw, 48px)/1.1 var(--heading);
+  letter-spacing: -1.8px;
+  color: #FFD54A;
+  margin: 0 0 15px;
+}
+
+.section-heading > p {
+  color: #FFFFFF;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.card-surface {
+  background: linear-gradient(
+    145deg,
+    rgba(17, 42, 67, .86),
+    rgba(10, 28, 48, .92)
+  );
+
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, .12);
+}
+
+

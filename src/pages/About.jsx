@@ -1,20 +1,19 @@
-import SectionHeading from '../components/SectionHeading.jsx';
+
+import SectionHeading from "../components/SectionHeading.jsx";
 
 export default function About() {
   return (
     <section id="about" className="section-shell section-pad">
       <div className="container">
-
         <SectionHeading
-          eyebrow="A LITTLE ABOUT ME"
-          title="Building with purpose."
-          description="A developer who enjoys turning ideas into thoughtful digital solutions."
+          eyebrow="GET TO KNOW ME"
+          title="About Me."
+          description="A little about my background, experience, and journey as a developer."
         />
 
         <div className="about-grid">
-
           <div className="about-main card-surface">
-            <span className="card-index">01 / ABOUT</span>
+            <span className="card-index">ABOUT</span>
 
             <h3>
               Curious by nature.<br />
@@ -22,23 +21,27 @@ export default function About() {
             </h3>
 
             <p>
-             I am a Computer Science and Engineering student passionate about full-stack web development and software engineering. I enjoy building practical, user-focused applications and turning ideas into simple, effective digital solutions. I am continuously improving my skills in modern web technologies, problem-solving, and data structures while exploring new ways to build reliable and meaningful software. I also enjoy learning new technologies and applying them to real-world development challenges. My goal is to grow as a software developer by building scalable, maintainable, and user-friendly applications.
+              I am a Computer Science and Engineering student passionate
+              about full-stack web development and software engineering.
+              I enjoy building practical, user-focused applications and
+              turning ideas into simple, effective digital solutions.
             </p>
+
+            <div className="about-education">
+              <h4>B.E. Computer Science and Engineering</h4>
+              <p>ACGCET, Karaikudi · 2024–2028</p>
+              <span>Anna University</span>
+            </div>
           </div>
 
           <div className="about-side">
-
             <div className="mini-stat card-surface">
-              <strong>
-                2,000<span>+</span>
-              </strong>
+              <strong>2,000+</strong>
               <p>Student results published & supported</p>
             </div>
 
             <div className="mini-stat card-surface">
-              <strong>
-                200<span>+</span>
-              </strong>
+              <strong>200+</strong>
               <p>Alumni & non-alumni users</p>
             </div>
 
@@ -46,17 +49,7 @@ export default function About() {
               <strong>04</strong>
               <p>Featured projects</p>
             </div>
-
-            <div className="about-note">
-              <span className="note-icon">✳</span>
-              <p>
-                Focused on clean implementation, practical problem-solving,
-                and continuous learning.
-              </p>
-            </div>
-
           </div>
-
         </div>
       </div>
     </section>

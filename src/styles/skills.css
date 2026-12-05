@@ -1,0 +1,217 @@
+
+/* =========================================
+   PREMIUM BENTO SKILLS DESIGN
+========================================= */
+
+.skills-bento {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+.skills-bento-card {
+  min-width: 0;
+  padding: 26px;
+  background: #101C2B;
+  border: 1px solid rgba(255, 213, 74, 0.16);
+  border-radius: 18px;
+  transition: border-color 0.3s ease,
+              background 0.3s ease,
+              transform 0.3s ease;
+}
+
+.skills-bento-card:hover {
+  border-color: rgba(255, 213, 74, 0.45);
+  background: #142235;
+  transform: translateY(-3px);
+}
+
+/* First category takes full width */
+
+.skills-bento-card-1 {
+  grid-column: 1 / -1;
+}
+
+/* Category headings */
+
+.skills-bento-header {
+  margin-bottom: 22px;
+}
+
+.skills-bento-header h3 {
+  color: #FFD54A;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* Technology grid */
+
+.skills-bento-items {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+/* Individual technology cards */
+
+.skills-bento-item {
+  min-width: 0;
+  min-height: 95px;
+  padding: 14px 9px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 11px;
+
+  background: #1B2939;
+  border: 1px solid rgba(255, 255, 255, 0.055);
+  border-radius: 12px;
+
+  text-align: center;
+  transition: background 0.25s ease,
+              border-color 0.25s ease,
+              transform 0.25s ease;
+}
+
+.skills-bento-item:hover {
+  background: #26374A;
+  border-color: #FFD54A;
+  transform: translateY(-3px);
+}
+
+/* Icons */
+
+.skills-bento-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFD54A;
+  font-size: 29px;
+  transition: transform 0.25s ease;
+}
+
+.skills-bento-item:hover .skills-bento-icon {
+  transform: scale(1.12);
+}
+
+/* Technology names */
+
+.skills-bento-name {
+  color: #F1F3F5;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+/* AWS services description */
+
+.skills-bento-description {
+  color: #B7C2D0;
+  font-size: 10px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .skills-bento {
+    gap: 14px;
+  }
+
+  .skills-bento-card {
+    padding: 21px;
+  }
+
+  .skills-bento-items {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .skills-bento-header h3 {
+    font-size: 19px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .skills-bento {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .skills-bento-card,
+  .skills-bento-card-1 {
+    grid-column: auto;
+    padding: 19px 15px;
+    border-radius: 15px;
+  }
+
+  .skills-bento-header {
+    margin-bottom: 17px;
+  }
+
+  .skills-bento-header h3 {
+    font-size: 18px;
+  }
+
+  .skills-bento-items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .skills-bento-item {
+    min-height: 88px;
+    padding: 12px 7px;
+    gap: 9px;
+  }
+
+  .skills-bento-icon {
+    font-size: 26px;
+  }
+
+  .skills-bento-name {
+    font-size: 13px;
+  }
+
+  .skills-bento-description {
+    font-size: 9px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+  .skills-bento-card {
+    padding: 16px 12px;
+  }
+
+  .skills-bento-header h3 {
+    font-size: 17px;
+  }
+
+  .skills-bento-item {
+    min-height: 82px;
+  }
+
+  .skills-bento-icon {
+    font-size: 23px;
+  }
+
+  .skills-bento-name {
+    font-size: 12px;
+  }
+}

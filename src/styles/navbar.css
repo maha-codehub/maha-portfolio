@@ -1,0 +1,71 @@
+/* =========================================
+   NAVBAR
+========================================= */
+
+.site-header {
+  height: 76px;
+  position: fixed;
+  z-index: 50;
+  inset: 0 0 auto;
+  background: rgba(7, 20, 38, .88);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font: 700 27px var(--heading);
+  letter-spacing: -2px;
+  color: #FFFFFF;
+}
+
+.brand span {
+  color: #FFD54A;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links > a {
+  font-size: 13px;
+  color: #E5E7EB;
+  transition: .2s;
+}
+
+.nav-links > a:hover,
+.nav-links > a.active {
+  color: #FFD54A;
+}
+
+.nav-links .nav-resume {
+  border: 1px solid rgba(255, 213, 74, .55);
+  border-radius: 7px;
+  padding: 10px 15px;
+  color: #FFD54A;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 0;
+  padding: 8px;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: #FFFFFF;
+  margin: 5px;
+}
+
+

@@ -1,0 +1,32 @@
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+  border-top: 1px solid var(--line);
+  background: #050807;
+  padding: 25px 0;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.footer .brand {
+  font-size: 23px;
+}
+
+.footer p,
+.back-top {
+  font-size: 11px;
+  color: #E5E7EB;
+}
+
+.back-top:hover {
+  color: #FFD54A;
+}
+
+

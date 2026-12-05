@@ -30,9 +30,6 @@ function App() {
           <About />
         </section>
 
-        <section id="education">
-          <Education />
-        </section>
 
         <section id="skills">
           <Skills />

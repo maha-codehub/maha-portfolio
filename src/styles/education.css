@@ -1,0 +1,201 @@
+
+/* =========================================
+   EDUCATION - COMPACT TIMELINE
+========================================= */
+
+.education-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 45px;
+  padding: 15px 0;
+}
+
+/* Connecting timeline */
+.education-grid::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  transform: translateX(-50%);
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    #FFD54A 12%,
+    #FFD54A 88%,
+    transparent
+  );
+}
+
+/* Education card */
+.education-card {
+  position: relative;
+  min-width: 0;
+  padding: 21px 23px;
+  border-radius: 14px;
+  background: #101C2B;
+  border: 1px solid rgba(255, 213, 74, 0.16);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-4px);
+  border-color: #FFD54A;
+}
+
+/* Alternating timeline positions */
+.education-card:nth-child(odd) {
+  grid-column: 1;
+}
+
+.education-card:nth-child(even) {
+  grid-column: 2;
+}
+
+/* Timeline dots */
+.timeline-dot {
+  position: absolute;
+  top: 28px;
+  width: 13px;
+  height: 13px;
+  background: #FFD54A;
+  border: 3px solid #101C2B;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(255, 213, 74, 0.15);
+  z-index: 2;
+}
+
+.education-card:nth-child(odd) .timeline-dot {
+  right: -52px;
+}
+
+.education-card:nth-child(even) .timeline-dot {
+  left: -51px;
+}
+
+/* Year label */
+.education-card .card-index {
+  display: block;
+  color: #FFD54A;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+/* Education title */
+.education-card h3 {
+  color: #FFD54A;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 16px 0 5px;
+}
+
+.education-card h4 {
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 0 0 10px;
+}
+
+/* Description */
+.education-card p {
+  color: #D5DCE5;
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Achievement tag */
+.education-tag {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 9px;
+  border-radius: 5px;
+  background: rgba(255, 213, 74, 0.10);
+  color: #FFD54A;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* Graduation year / score */
+.education-year {
+  display: block;
+  margin-top: 12px;
+  color: #FFD54A;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* =========================================
+   MOBILE TIMELINE
+========================================= */
+
+@media (max-width: 768px) {
+  .education-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 10px 0 10px 28px;
+  }
+
+  .education-grid::before {
+    left: 7px;
+    transform: none;
+  }
+
+  .education-card:nth-child(odd),
+  .education-card:nth-child(even) {
+    grid-column: 1;
+  }
+
+  .education-card {
+    padding: 19px 17px;
+  }
+
+  .education-card .timeline-dot,
+  .education-card:nth-child(odd) .timeline-dot,
+  .education-card:nth-child(even) .timeline-dot {
+    left: -28px;
+    right: auto;
+    top: 25px;
+    width: 13px;
+    height: 13px;
+  }
+
+  .education-card h3 {
+    font-size: 19px;
+  }
+
+  .education-card h4 {
+    font-size: 13px;
+  }
+
+  .education-card p {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+  .education-grid {
+    padding-left: 25px;
+  }
+
+  .education-card {
+    padding: 17px 14px;
+  }
+
+  .education-card h3 {
+    font-size: 18px;
+  }
+
+  .education-card p {
+    font-size: 12px;
+  }
+}

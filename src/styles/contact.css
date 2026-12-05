@@ -1,0 +1,90 @@
+/* =========================================
+   CONTACT
+========================================= */
+
+.contact-section {
+  background:
+    radial-gradient(
+      ellipse at 80% 50%,
+      rgba(255, 213, 74, .13),
+      transparent 45%
+    );
+}
+
+.contact-panel {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 50px;
+  padding: 38px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(17, 42, 67, .86),
+    rgba(10, 28, 48, .92)
+  );
+
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.contact-copy h3 {
+  font: 700 42px/1.1 var(--heading);
+  letter-spacing: -1.5px;
+  margin: 20px 0;
+  color: #FFD54A;
+}
+
+.contact-copy p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #FFFFFF;
+  max-width: 370px;
+  margin-bottom: 25px;
+}
+
+.contact-details {
+  display: grid;
+  align-content: center;
+}
+
+.contact-details > a,
+.contact-location {
+  display: grid;
+  grid-template-columns: 80px 1fr 20px;
+  gap: 10px;
+  align-items: center;
+
+  padding: 17px 0;
+
+  border-bottom: 1px solid var(--line);
+}
+
+.contact-details > a span,
+.contact-location span {
+  font-size: 11px;
+  color: #E5E7EB;
+}
+
+.contact-details > a b,
+.contact-location b {
+  font-size: 13px;
+  color: #FFFFFF;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.contact-details > a i {
+  font-style: normal;
+  color: #FFD54A;
+}
+
+.contact-details > a:hover b {
+  color: #FFD54A;
+}
+
+.contact-location {
+  grid-template-columns: 80px 1fr;
+  border: 0;
+}
+
+
